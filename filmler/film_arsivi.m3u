@@ -1,8 +1,8 @@
 #EXTM3U
-# Güncelleme Tarihi: 03.12.2026
+# Güncelleme Tarihi: 04.12.2026
 # Toplam Film Sayısı: 1194
 
-# === 💥 AKSIYON (260 ADET) ===
+# === 💥 AKSIYON (259 ADET) ===
 #EXTINF:-1 tvg-name="Street Fighter" tvg-logo="https://image.tmdb.org/t/p/w500/p7rhLltWk0wx6cNB0uPl95wPTUG.jpg" group-title="💥 Aksiyon", Street Fighter (2026) ⭐ 6.4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
@@ -15,11 +15,11 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Kıyamet Z: Yeni Dünya" tvg-logo="https://image.tmdb.org/t/p/w500/pS2R3DEiucuizVkKP80qzdO97TE.jpg" group-title="💥 Aksiyon", Kıyamet Z: Yeni Dünya (2026) ⭐ 6.1
+#EXTINF:-1 tvg-name="Kıyamet Z: Yeni Dünya" tvg-logo="https://image.tmdb.org/t/p/w500/pS2R3DEiucuizVkKP80qzdO97TE.jpg" group-title="💥 Aksiyon", Kıyamet Z: Yeni Dünya (2026) ⭐ 6.2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Vahşi Gece 2" tvg-logo="https://image.tmdb.org/t/p/w500/va9nZ7lLhZPxIZqBAtlES46kC6g.jpg" group-title="💥 Aksiyon", Vahşi Gece 2 (2026) ⭐ 6.7
+#EXTINF:-1 tvg-name="Vahşi Gece 2" tvg-logo="https://image.tmdb.org/t/p/w500/va9nZ7lLhZPxIZqBAtlES46kC6g.jpg" group-title="💥 Aksiyon", Vahşi Gece 2 (2026) ⭐ 6.8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -47,15 +47,15 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Canavar" tvg-logo="https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg" group-title="💥 Aksiyon", Canavar (2026) ⭐ 5.4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://vixolity.com
-https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Star Wars: Mandalorian ve Grogu" tvg-logo="https://image.tmdb.org/t/p/w500/twJgioJt2pe3yUmmth5obRxRgnM.jpg" group-title="💥 Aksiyon", Star Wars: Mandalorian ve Grogu (2026) ⭐ 7.4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Sınırsız" tvg-logo="https://image.tmdb.org/t/p/w500/pZaaOG9H5qJT8PpgRzbkAQQJo1h.jpg" group-title="💥 Aksiyon", Sınırsız (2026) ⭐ 8.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vixolity.com
+https://vixolity.com{imdbId}/
+#EXTINF:-1 tvg-name="Canavar" tvg-logo="https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg" group-title="💥 Aksiyon", Canavar (2026) ⭐ 5.4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -72,10 +72,6 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Best Pancakes in the County" tvg-logo="https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg" group-title="💥 Aksiyon", Best Pancakes in the County (2026) ⭐ 6.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://vixolity.com
-https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="仮面ライダーゼッツ さよならのミッション" tvg-logo="https://image.tmdb.org/t/p/w500/xVaaL0RG2AkGYcfxXTMoTTDKOXR.jpg" group-title="💥 Aksiyon", 仮面ライダーゼッツ さよならのミッション (2026) ⭐ 0.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -399,15 +395,15 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="The Witch Part II: Diğeri" tvg-logo="https://image.tmdb.org/t/p/w500/cah6iIYQBctvCmBjsKGb1NCiygr.jpg" group-title="💥 Aksiyon", The Witch Part II: Diğeri (2022) ⭐ 7.5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://vixolity.com
-https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Acil İniş" tvg-logo="https://image.tmdb.org/t/p/w500/a2vdt1X1J3ckmVmmlrRxvi7y0yf.jpg" group-title="💥 Aksiyon", Acil İniş (2022) ⭐ 7.4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Komplo" tvg-logo="https://image.tmdb.org/t/p/w500/zQplBSRYvxVrjnEqnxLKaOXv2IJ.jpg" group-title="💥 Aksiyon", Komplo (2022) ⭐ 6.3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vixolity.com
+https://vixolity.com{imdbId}/
+#EXTINF:-1 tvg-name="The Witch Part II: Diğeri" tvg-logo="https://image.tmdb.org/t/p/w500/cah6iIYQBctvCmBjsKGb1NCiygr.jpg" group-title="💥 Aksiyon", The Witch Part II: Diğeri (2022) ⭐ 7.5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -719,15 +715,15 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="The Witch Part I: İntikam" tvg-logo="https://image.tmdb.org/t/p/w500/kIC6GRl2F67hBblAP2K267akMEN.jpg" group-title="💥 Aksiyon", The Witch Part I: İntikam (2018) ⭐ 7.9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://vixolity.com
-https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Örümcek Ağındaki Kız" tvg-logo="https://image.tmdb.org/t/p/w500/zwhyD7ViDUtUYPpbKULoX7OTPxg.jpg" group-title="💥 Aksiyon", Örümcek Ağındaki Kız (2018) ⭐ 6.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Kaçış Planı 2: Hades" tvg-logo="https://image.tmdb.org/t/p/w500/mbT7AvKATm9vFsY01L5tyK2ZHwl.jpg" group-title="💥 Aksiyon", Kaçış Planı 2: Hades (2018) ⭐ 5.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vixolity.com
+https://vixolity.com{imdbId}/
+#EXTINF:-1 tvg-name="The Witch Part I: İntikam" tvg-logo="https://image.tmdb.org/t/p/w500/kIC6GRl2F67hBblAP2K267akMEN.jpg" group-title="💥 Aksiyon", The Witch Part I: İntikam (2018) ⭐ 7.9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -1045,11 +1041,11 @@ https://vixolity.com{imdbId}/
 https://vixolity.com{imdbId}/
 
 # === 🎭 DRAM (178 ADET) ===
-#EXTINF:-1 tvg-name="Way of the Warrior Kid" tvg-logo="https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg" group-title="🎭 Dram", Way of the Warrior Kid (2026) ⭐ 7.9
+#EXTINF:-1 tvg-name="Way of the Warrior Kid" tvg-logo="https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg" group-title="🎭 Dram", Way of the Warrior Kid (2026) ⭐ 8.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Notre Dame'ın Kamburu, Paris'in Ruhu" tvg-logo="https://image.tmdb.org/t/p/w500/1ehMW3tG11vfyfjMmYR580Jd6fg.jpg" group-title="🎭 Dram", Notre Dame'ın Kamburu, Paris'in Ruhu (2026) ⭐ 6.5
+#EXTINF:-1 tvg-name="Notre Dame'ın Kamburu, Paris'in Ruhu" tvg-logo="https://image.tmdb.org/t/p/w500/1ehMW3tG11vfyfjMmYR580Jd6fg.jpg" group-title="🎭 Dram", Notre Dame'ın Kamburu, Paris'in Ruhu (2026) ⭐ 6.6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -1077,7 +1073,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Oyun Dışı 3: Son Oyun" tvg-logo="https://image.tmdb.org/t/p/w500/kAATwaStExqqeAWTEuC5xzdEGx4.jpg" group-title="🎭 Dram", Oyun Dışı 3: Son Oyun (2026) ⭐ 5.5
+#EXTINF:-1 tvg-name="Oyun Dışı 3: Son Oyun" tvg-logo="https://image.tmdb.org/t/p/w500/kAATwaStExqqeAWTEuC5xzdEGx4.jpg" group-title="🎭 Dram", Oyun Dışı 3: Son Oyun (2026) ⭐ 5.6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -1325,11 +1321,11 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Fransız Postası" tvg-logo="https://image.tmdb.org/t/p/w500/AioVs7ilfxi9FTHELNQCpiI50Z5.jpg" group-title="🎭 Dram", Fransız Postası (2021) ⭐ 7.0
+#EXTINF:-1 tvg-name="Drive My Car" tvg-logo="https://image.tmdb.org/t/p/w500/6BkE8l4NK4fWw0PLrE9oGY6feuH.jpg" group-title="🎭 Dram", Drive My Car (2021) ⭐ 7.4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Drive My Car" tvg-logo="https://image.tmdb.org/t/p/w500/6BkE8l4NK4fWw0PLrE9oGY6feuH.jpg" group-title="🎭 Dram", Drive My Car (2021) ⭐ 7.4
+#EXTINF:-1 tvg-name="Fransız Postası" tvg-logo="https://image.tmdb.org/t/p/w500/AioVs7ilfxi9FTHELNQCpiI50Z5.jpg" group-title="🎭 Dram", Fransız Postası (2021) ⭐ 7.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -1803,7 +1799,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Chainsaw Man - The Movie: Reze Arc" tvg-logo="https://image.tmdb.org/t/p/w500/dUbacBfy6M0EBLPssQhJFhtHxIU.jpg" group-title="🐭 Animasyon", Chainsaw Man - The Movie: Reze Arc (2025) ⭐ 8.6
+#EXTINF:-1 tvg-name="Chainsaw Man - The Movie: Reze Arc" tvg-logo="https://image.tmdb.org/t/p/w500/dUbacBfy6M0EBLPssQhJFhtHxIU.jpg" group-title="🐭 Animasyon", Chainsaw Man - The Movie: Reze Arc (2025) ⭐ 8.5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -2273,7 +2269,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Breeder" tvg-logo="https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg" group-title="👻 Korku", Breeder (2026) ⭐ 7.0
+#EXTINF:-1 tvg-name="Breeder" tvg-logo="https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg" group-title="👻 Korku", Breeder (2026) ⭐ 7.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -2305,7 +2301,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Silahlar" tvg-logo="https://image.tmdb.org/t/p/w500/xhOBuRRfQFH0IQyLPJeMOCa4hlY.jpg" group-title="👻 Korku", Silahlar (2025) ⭐ 7.3
+#EXTINF:-1 tvg-name="Silahlar" tvg-logo="https://image.tmdb.org/t/p/w500/xhOBuRRfQFH0IQyLPJeMOCa4hlY.jpg" group-title="👻 Korku", Silahlar (2025) ⭐ 7.2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -2722,7 +2718,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 
-# === 😂 KOMEDI (112 ADET) ===
+# === 😂 KOMEDI (111 ADET) ===
 #EXTINF:-1 tvg-name="Recep İvedik 8: Veresiye" tvg-logo="https://image.tmdb.org/t/p/w500/mpdCEMQwFn9Oq5sjix5EMc4mZQf.jpg" group-title="😂 Komedi", Recep İvedik 8: Veresiye (2026) ⭐ 0.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
@@ -2731,15 +2727,15 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Can Dostumun Mükemmel Noel'i" tvg-logo="https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg" group-title="😂 Komedi", Can Dostumun Mükemmel Noel'i (2026) ⭐ 6.9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://vixolity.com
-https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Coyote Acme'ye Karşı" tvg-logo="https://image.tmdb.org/t/p/w500/tiS1RDaTrPftGZ0yGNaUW5DLuir.jpg" group-title="😂 Komedi", Coyote Acme'ye Karşı (2026) ⭐ 8.2
+#EXTINF:-1 tvg-name="Can Dostumun Mükemmel Noel'i" tvg-logo="https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg" group-title="😂 Komedi", Can Dostumun Mükemmel Noel'i (2026) ⭐ 7.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="சீன்" tvg-logo="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" group-title="😂 Komedi", சீன் (2026) ⭐ 8.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vixolity.com
+https://vixolity.com{imdbId}/
+#EXTINF:-1 tvg-name="Coyote Acme'ye Karşı" tvg-logo="https://image.tmdb.org/t/p/w500/tiS1RDaTrPftGZ0yGNaUW5DLuir.jpg" group-title="😂 Komedi", Coyote Acme'ye Karşı (2026) ⭐ 8.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -2768,10 +2764,6 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Davet" tvg-logo="https://image.tmdb.org/t/p/w500/zs9BCL44LFPaQwWIvsIokP6r3mG.jpg" group-title="😂 Komedi", Davet (2026) ⭐ 7.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://vixolity.com
-https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Şeytan Marka Giyer 2" tvg-logo="https://image.tmdb.org/t/p/w500/hPlQcLyL7J58mPzY8tRmS2wmfbN.jpg" group-title="😂 Komedi", Şeytan Marka Giyer 2 (2026) ⭐ 7.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -3172,7 +3164,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 
-# === 🗺️ MACERA (73 ADET) ===
+# === 🗺️ MACERA (74 ADET) ===
 #EXTINF:-1 tvg-name="Odyssey" tvg-logo="https://image.tmdb.org/t/p/w500/edC4JzDHJUoQddhbHlBNSU3RHPR.jpg" group-title="🗺️ Macera", Odyssey (2026) ⭐ 8.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
@@ -3190,6 +3182,10 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Yerime Geç" tvg-logo="https://image.tmdb.org/t/p/w500/qOGVmgnIO71nIffkGmGtGmhHLdN.jpg" group-title="🗺️ Macera", Yerime Geç (2026) ⭐ 8.8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vixolity.com
+https://vixolity.com{imdbId}/
+#EXTINF:-1 tvg-name="Jumanji: Büyük Kaçış" tvg-logo="https://image.tmdb.org/t/p/w500/6DDWUcisWZbweLFRbELZB5Lhb5b.jpg" group-title="🗺️ Macera", Jumanji: Büyük Kaçış (2026) ⭐ 0.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -3479,11 +3475,11 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Umut" tvg-logo="https://image.tmdb.org/t/p/w500/ptqlN6mDIAqJjVA86J5eOoG82zc.jpg" group-title="🎬 Bilim-Kurgu", Umut (2026) ⭐ 6.9
+#EXTINF:-1 tvg-name="Dune: Çöl Gezegeni - Bölüm Üç" tvg-logo="https://image.tmdb.org/t/p/w500/sfAtwC0GSdcwVnstu62Mv3n0lbh.jpg" group-title="🎬 Bilim-Kurgu", Dune: Çöl Gezegeni - Bölüm Üç (2026) ⭐ 0.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Dune: Çöl Gezegeni - Bölüm Üç" tvg-logo="https://image.tmdb.org/t/p/w500/sfAtwC0GSdcwVnstu62Mv3n0lbh.jpg" group-title="🎬 Bilim-Kurgu", Dune: Çöl Gezegeni - Bölüm Üç (2026) ⭐ 0.0
+#EXTINF:-1 tvg-name="Umut" tvg-logo="https://image.tmdb.org/t/p/w500/ptqlN6mDIAqJjVA86J5eOoG82zc.jpg" group-title="🎬 Bilim-Kurgu", Umut (2026) ⭐ 6.9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -3728,7 +3724,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 
-# === 🔪 GERILIM (50 ADET) ===
+# === 🔪 GERILIM (51 ADET) ===
 #EXTINF:-1 tvg-name="Balina Düşüşü" tvg-logo="https://image.tmdb.org/t/p/w500/uIkjsuUOMnliwh0l7OorEbzCvdz.jpg" group-title="🔪 Gerilim", Balina Düşüşü (2026) ⭐ 7.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
@@ -3746,6 +3742,10 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Heartland" tvg-logo="https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg" group-title="🔪 Gerilim", Heartland (2026) ⭐ 6.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vixolity.com
+https://vixolity.com{imdbId}/
+#EXTINF:-1 tvg-name="Sırlar" tvg-logo="https://image.tmdb.org/t/p/w500/v39bSfArdbaE3cnHByrC78afbiz.jpg" group-title="🔪 Gerilim", Sırlar (2026) ⭐ 6.5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -3797,7 +3797,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Düşüş" tvg-logo="https://image.tmdb.org/t/p/w500/b0I8c8XkCMurFrajk7JzKTqMNEt.jpg" group-title="🔪 Gerilim", Düşüş (2022) ⭐ 7.2
+#EXTINF:-1 tvg-name="Düşüş" tvg-logo="https://image.tmdb.org/t/p/w500/b0I8c8XkCMurFrajk7JzKTqMNEt.jpg" group-title="🔪 Gerilim", Düşüş (2022) ⭐ 7.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -3931,7 +3931,7 @@ https://vixolity.com{imdbId}/
 https://vixolity.com{imdbId}/
 
 # === 👨‍👩‍👧 AILE (47 ADET) ===
-#EXTINF:-1 tvg-name="Sihirli Torba" tvg-logo="https://image.tmdb.org/t/p/w500/3ts1m51RycnJSrDNK7kPYO7IGfy.jpg" group-title="👨‍👩‍👧 Aile", Sihirli Torba (2026) ⭐ 6.0
+#EXTINF:-1 tvg-name="Sihirli Torba" tvg-logo="https://image.tmdb.org/t/p/w500/3ts1m51RycnJSrDNK7kPYO7IGfy.jpg" group-title="👨‍👩‍👧 Aile", Sihirli Torba (2026) ⭐ 6.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -4015,15 +4015,15 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Jingle Jangle: Bir Noel Yolculuğu" tvg-logo="https://image.tmdb.org/t/p/w500/5RbyHIVydD3Krmec1LlUV7rRjet.jpg" group-title="👨‍👩‍👧 Aile", Jingle Jangle: Bir Noel Yolculuğu (2020) ⭐ 6.5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://vixolity.com
-https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Kahramanlık Sırası Bizde" tvg-logo="https://image.tmdb.org/t/p/w500/1S21HpcKY6uQ9UAw68aICmrJaq6.jpg" group-title="👨‍👩‍👧 Aile", Kahramanlık Sırası Bizde (2020) ⭐ 5.9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
 #EXTINF:-1 tvg-name="Fineas ve Förb: Candace Evrene Karşı" tvg-logo="https://image.tmdb.org/t/p/w500/m5ZGqyTN8BMRO3OApuSWHBfyySg.jpg" group-title="👨‍👩‍👧 Aile", Fineas ve Förb: Candace Evrene Karşı (2020) ⭐ 7.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vixolity.com
+https://vixolity.com{imdbId}/
+#EXTINF:-1 tvg-name="Jingle Jangle: Bir Noel Yolculuğu" tvg-logo="https://image.tmdb.org/t/p/w500/5RbyHIVydD3Krmec1LlUV7rRjet.jpg" group-title="👨‍👩‍👧 Aile", Jingle Jangle: Bir Noel Yolculuğu (2020) ⭐ 6.5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -4059,7 +4059,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Dostumun Yolculuğu" tvg-logo="https://image.tmdb.org/t/p/w500/wquJChp0NpoqthYdE3YjXNNxvVC.jpg" group-title="👨‍👩‍👧 Aile", Dostumun Yolculuğu (2019) ⭐ 8.1
+#EXTINF:-1 tvg-name="Dostumun Yolculuğu" tvg-logo="https://image.tmdb.org/t/p/w500/wquJChp0NpoqthYdE3YjXNNxvVC.jpg" group-title="👨‍👩‍👧 Aile", Dostumun Yolculuğu (2019) ⭐ 8.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -4295,11 +4295,11 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="İdeal Koca" tvg-logo="https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg" group-title="💕 Romantik", İdeal Koca (2026) ⭐ 7.6
+#EXTINF:-1 tvg-name="İdeal Koca" tvg-logo="https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg" group-title="💕 Romantik", İdeal Koca (2026) ⭐ 7.5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="En Uzun Noel" tvg-logo="https://image.tmdb.org/t/p/w500/jWxy9RrCGo6e61sY1w6fLUi0jdP.jpg" group-title="💕 Romantik", En Uzun Noel (2026) ⭐ 7.0
+#EXTINF:-1 tvg-name="En Uzun Noel" tvg-logo="https://image.tmdb.org/t/p/w500/jWxy9RrCGo6e61sY1w6fLUi0jdP.jpg" group-title="💕 Romantik", En Uzun Noel (2026) ⭐ 7.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -4311,7 +4311,7 @@ https://vixolity.com{imdbId}/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
-#EXTINF:-1 tvg-name="Holiday Ever After: A Disney World Wish Come True" tvg-logo="https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg" group-title="💕 Romantik", Holiday Ever After: A Disney World Wish Come True (2026) ⭐ 7.9
+#EXTINF:-1 tvg-name="Holiday Ever After: A Disney World Wish Come True" tvg-logo="https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg" group-title="💕 Romantik", Holiday Ever After: A Disney World Wish Come True (2026) ⭐ 7.5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
@@ -4579,7 +4579,7 @@ https://vixolity.com{imdbId}/
 https://vixolity.com{imdbId}/
 
 # === 🔍 GIZEM (18 ADET) ===
-#EXTINF:-1 tvg-name="Verity: Gerçeğin Diğer Kıyısı" tvg-logo="https://image.tmdb.org/t/p/w500/yKLBWj6KXJNgRQtzZ9aCgSxyYEC.jpg" group-title="🔍 Gizem", Verity: Gerçeğin Diğer Kıyısı (2026) ⭐ 7.0
+#EXTINF:-1 tvg-name="Verity: Gerçeğin Diğer Kıyısı" tvg-logo="https://image.tmdb.org/t/p/w500/yKLBWj6KXJNgRQtzZ9aCgSxyYEC.jpg" group-title="🔍 Gizem", Verity: Gerçeğin Diğer Kıyısı (2026) ⭐ 6.9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vixolity.com
 https://vixolity.com{imdbId}/
